@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Premier University</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar">
+    
+    <div class="nav-inner">
+
+      <!-- Logo -->
+      <div class="nav-logo">
+        <img src="./asset/logo1.png" alt="Premier University Logo" class="logo-img"/>
+        <div class="logo-text">
+          <span class="logo-name">Premier University</span>
+          <span class="logo-tagline">Center Of Excellence For Quality Learning</span>
+        </div>
+      </div>
+
+      <!-- Nav Links -->
+      <nav class="nav-links">
+        <a href="#" class="nav-item">Home</a>
+
+        <div class="dropdown">
+          <a href="#" class="nav-item dropdown-toggle">About <i class="fas fa-caret-down"></i></a>
+          <div class="dropdown-menu">
+            <a href="#">History</a>
+            <a href="#">Mission & Vision</a>
+            <a href="#">Administration</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <a href="#" class="nav-item dropdown-toggle">Authorities <i class="fas fa-caret-down"></i></a>
+          <div class="dropdown-menu">
+            <a href="#">Chancellor</a>
+            <a href="#">Vice Chancellor</a>
+            <a href="#">Board of Trustees</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <a href="#" class="nav-item dropdown-toggle">Academics <i class="fas fa-caret-down"></i></a>
+          <div class="dropdown-menu">
+            <a href="#">Departments</a>
+            <a href="#">Programs</a>
+            <a href="#">Faculties</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <a href="#" class="nav-item dropdown-toggle">Admission <i class="fas fa-caret-down"></i></a>
+          <div class="dropdown-menu">
+            <a href="#">Undergraduate</a>
+            <a href="#">Postgraduate</a>
+            <a href="#">Requirements</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <a href="#" class="nav-item dropdown-toggle">Global Alliance <i class="fas fa-caret-down"></i></a>
+          <div class="dropdown-menu">
+            <a href="#">Partner Universities</a>
+            <a href="#">Exchange Programs</a>
+          </div>
+        </div>
+
+
+
+        <div class="dropdown">
+          <a href="#" class="nav-item">Library<i class="fas fa-caret-down"></i></a>
+          <div class="dropdown-menu">
+            <a href="#">CSE</a>
+            <a href="#"> EEE</a>
+          </div>
+        </div>
+
+        
+ <div class="dropdown">
+          <a href="#" class="nav-item">Journal<i class="fas fa-caret-down"></i></a>
+          <div class="dropdown-menu">
+            <a href="#">BBC</a>
+            <a href="#">NEWS24</a>
+          </div>
+        </div>
+         
+
+
+
+        
+
+        <div class="dropdown">
+          <a href="#" class="nav-item dropdown-toggle">Foreign Students <i class="fas fa-caret-down"></i></a>
+          <div class="dropdown-menu">
+            <a href="#">Admission Process</a>
+            <a href="#">Visa Information</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <a href="#" class="nav-item dropdown-toggle">Notice Board <i class="fas fa-caret-down"></i></a>
+          <div class="dropdown-menu">
+            <a href="#">Notices</a>
+            <a href="#">Circulars</a>
+            <a href="#">Events</a>
+          </div>
+        </div>
+
+        <!-- Login Button in Nav 
+        <button class="nav-login-btn" onclick="showPage('login-page')">Login</button>
+      </nav>  -->
+
+      <!-- Hamburger for mobile -->
+      <button class="hamburger" id="hamburgerBtn" onclick="toggleMobileNav()">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HOME PAGE ===================== -->
+  <div id="home-page" class="page active">
+    <div class="hero">
+      <h1>Welcome to Premier University</h1>
+      <p>Center of Excellence for Quality Learning</p>
+      <button class="btn-primary" onclick="showPage('login-page')">Sign In / Sign Up</button>
+    </div>
+  </div>
+
+  <!-- ===================== LOGIN PAGE ===================== -->
+  <!-- ===================== LOGIN PAGE ===================== -->
+  <div id="login-page" class="page">
+
+    <!-- Pure CSS Background Slider -->
+    <div class="login-bg-slider">
+      <div class="slide slide1"></div>
+      <div class="slide slide2"></div>
+    </div>
+    <div class="login-bg-overlay"></div>
+
+    <div class="auth-wrapper">
+
+      <!-- CARD 1: Sign In or Sign Up choice (Harvard style) -->
+      <div id="auth-choice" class="auth-card">
+        <h2>Welcome to Premier University</h2>
+        <div class="auth-box">
+          <h3>Sign In or Sign Up</h3>
+          <p>To continue, please <span class="link-text" onclick="showAuthForm('signin')">sign in</span> or create a new account.</p>
+          <button class="btn-signin" onclick="showAuthForm('signin')">Sign In</button>
+          <button class="btn-signup" onclick="showAuthForm('signup')">Sign Up</button>
+          <div class="divider"><span>or authorize with</span></div>
+          <div class="social-btns">
+            <button class="social-btn facebook"><i class="fab fa-facebook-f"></i> Facebook</button>
+            <button class="social-btn google"><i class="fab fa-google"></i> Google</button>
+          </div>
+        </div>
+        <p class="back-home" onclick="showPage('home-page')"><i class="fas fa-arrow-left"></i> Back to Home</p>
+      </div>
+
+      <!-- CARD 2: Sign In Form (Cambridge style) -->
+      <div id="auth-signin" class="auth-card hidden">
+        <div class="auth-logo">
+          <img src="./asset/logo1.png" alt="Premier University" class="form-logo"/>
+          <div>
+            <span class="logo-name" style="color: rgb(249, 250, 251);">Premier University</span>
+            <span class="logo-tagline" style="color: rgb(254, 255, 255);">Center Of Excellence For Quality Learning</span>
+          </div>
+        </div> 
+        <div class="auth-box">
+          <h3>Sign in</h3>
+          <p class="sub-text">To continue, please sign in to My Premier University.</p>
+
+          <label>Email address</label>
+          <input type="email" placeholder="Enter your email" class="auth-input"/>
+
+          <label>Password</label>
+          <div class="password-wrap">
+            <input type="password" id="signinPass" placeholder="Enter your password" class="auth-input"/>
+            <i class="fas fa-eye toggle-eye" onclick="togglePass('signinPass', this)"></i>
+          </div>
+          <a href="#" class="forgot-link">Forgotten password?</a>
+
+          <button class="btn-signin full-width">Sign in</button>
+
+          <div class="divider"><span>Or, sign in with:</span></div>
+          <div class="social-grid">
+            <button class="social-btn facebook"><i class="fab fa-facebook-f"></i> Facebook</button>
+            <button class="social-btn google"><i class="fab fa-google"></i> Google</button>
+            <button class="social-btn apple"><i class="fab fa-apple"></i> Sign in with Apple</button>
+            <button class="social-btn microsoft"><i class="fab fa-microsoft"></i> Microsoft</button>
+            <button class="social-btn staff"><i class="fas fa-id-badge"></i> Staff account</button>
+          </div>
+
+          <div class="divider"></div>
+          <p class="no-account">Don't have an account?</p>
+          <button class="btn-create" onclick="showAuthForm('signup')">Create new account</button>
+          <p class="back-link" onclick="showAuthForm('choice')"><i class="fas fa-arrow-left"></i> Back</p>
+        </div>
+      </div>
+
+      <!-- CARD 3: Sign Up Form -->
+      <div id="auth-signup" class="auth-card hidden">
+        <div class="auth-logo">
+          <img src="./asset/logo1.png" alt="Premier University" class="form-logo"/>
+          <div>
+            <span class="logo-name" style="color: aliceblue;">Premier University</span>
+            <span class="logo-tagline" style="color: aliceblue;">Center Of Excellence For Quality Learning</span>
+          </div>
+        </div>
+        <div class="auth-box">
+          <h3>Create Account</h3>
+          <p class="sub-text">Join Premier University today.</p>
+
+          <label>Full Name</label>
+          <input type="text" placeholder="Enter your full name" class="auth-input"/>
+
+          <label>Email address</label>
+          <input type="email" placeholder="Enter your email" class="auth-input"/>
+
+          <label>Password</label>
+          <div class="password-wrap">
+            <input type="password" id="signupPass" placeholder="Create a password" class="auth-input"/>
+            <i class="fas fa-eye toggle-eye" onclick="togglePass('signupPass', this)"></i>
+          </div>
+
+          <label>Confirm Password</label>
+          <div class="password-wrap">
+            <input type="password" id="signupPass2" placeholder="Confirm your password" class="auth-input"/>
+            <i class="fas fa-eye toggle-eye" onclick="togglePass('signupPass2', this)"></i>
+          </div>
+
+          <button class="btn-signin full-width" style="margin-top:18px;">Sign Up</button>
+          <p class="back-link" onclick="showAuthForm('choice')"><i class="fas fa-arrow-left"></i> Back</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Page switching
+    function showPage(pageId) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById(pageId).classList.add('active');
+      if (pageId === 'login-page') showAuthForm('choice');
+    }
+
+    // Auth form switching
+    function showAuthForm(form) {
+      document.getElementById('auth-choice').classList.add('hidden');
+      document.getElementById('auth-signin').classList.add('hidden');
+      document.getElementById('auth-signup').classList.add('hidden');
+      if (form === 'choice') document.getElementById('auth-choice').classList.remove('hidden');
+      if (form === 'signin') document.getElementById('auth-signin').classList.remove('hidden');
+      if (form === 'signup') document.getElementById('auth-signup').classList.remove('hidden');
+    }
+
+    // Password toggle
+    function togglePass(inputId, icon) {
+      const input = document.getElementById(inputId);
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.classList.replace('fa-eye', 'fa-eye-slash');
+      } else {
+        input.type = 'password';
+        icon.classList.replace('fa-eye-slash', 'fa-eye');
+      }
+    }
+
+    // Mobile nav toggle
+    function toggleMobileNav() {
+      document.querySelector('.nav-links').classList.toggle('mobile-open');
+    }
+  </script>
+</body>
+</html>
